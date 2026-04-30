@@ -1,6 +1,13 @@
 # Agent Identity Passport
 
+[![Build](https://github.com/Retsumdk/agent-identity-passport/workflows/CI/badge.svg)](https://github.com/Retsumdk/agent-identity-passport/actions)
+[![TypeScript](https://img.shields.io/badge/typescript-5.0-blue.svg)](https://www.typescriptlang.org/)
+[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-v1.0.0-orange.svg)](https://github.com/Retsumdk/agent-identity-passport/releases)
+
 Cryptographic identity management for AI agents with verifiable credentials, session continuity, and cross-instance identity verification.
+
+## Features
 
 ## Features
 
@@ -279,3 +286,8 @@ bun test
 ## License
 
 MIT
+## 🔗 Related Repos
+
+- [agent-verification-trust](https://github.com/Retsumdk/agent-verification-trust) — Agent verification and trust system
+- [agent-memory-store](https://github.com/Retsumdk/agent-memory-store) — Persistent memory storage for AI agents
+- [agent-task-orchestrator](https://github.com/Retsumdk/agent-task-orchestrator) — Multi-agent workflow orchestration
