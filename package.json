@@ -1,17 +1,26 @@
 {
   "name": "agent-identity-passport",
-  "description": "Cryptographic identity management for AI agents with verifiable credentials, session continuity, and cross-instance identity verification",
   "version": "1.0.0",
+  "description": "Cryptographic identity management for AI agents with verifiable credentials, session continuity, and cross-instance identity verification",
+  "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "agent-identity-passport": "./bin/cli.js"
+  },
   "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target node",
     "test": "bun test",
-    "build": "tsc"
+    "lint": "echo 'No linter configured'",
+    "prepublish": "bun run build"
   },
   "dependencies": {
     "commander": "^11.1.0"
   },
   "devDependencies": {
-    "bun-types": "^1.0.0",
-    "typescript": "^5.3.0"
+    "@types/bun": "^1.0.0",
+    "bun-types": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
